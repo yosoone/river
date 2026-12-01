@@ -13,3 +13,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://river.yoso.one/sitemap.xml

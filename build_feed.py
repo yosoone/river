@@ -5,7 +5,8 @@ Run from the river folder after adding or editing texts:
 
     python3 build_feed.py
 
-One item per text, linking to its page (https://river.yoso.one/#t<n>).
+One item per text, linking to its own page (https://river.yoso.one/t/<n>/).
+It then runs build_pages.py, so every text's page and sitemap.xml stay in step.
 Texts have no dates of their own, so each item's date is the day it first
 appeared in the feed: dates already in feed.xml are kept, and only new texts
 get the time of this run. Feed readers therefore show only what is new.
@@ -71,7 +72,7 @@ def main():
         out.append(
             "  <item>\n"
             f"    <title>{xml_escape(t)}</title>\n"
-            f"    <link>{SITE}#t{n}</link>\n"
+            f"    <link>{SITE}t/{n}/</link>\n"
             f'    <guid isPermaLink="false">{guid}</guid>\n'
             f"    <pubDate>{date}</pubDate>\n"
             f"    <description>{xml_escape(body)}</description>\n"
@@ -97,3 +98,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import build_pages
+    build_pages.build()

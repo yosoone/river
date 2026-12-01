@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="fr" data-route="t21" data-page-lang="fr">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guéris-toi pour guérir les autres, guéris les autres pour te guérir. Il n’y a pas d’autre. — Yoso">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<link rel="alternate" type="application/rss+xml" title="River 川" href="https://river.yoso.one/feed.xml">
+<title>L’autre · River 川</title>
+<!-- seo: made by build_pages.py -->
+<link rel="canonical" href="https://river.yoso.one/fr/t/21/">
+<link rel="alternate" hreflang="en" href="https://river.yoso.one/t/21/">
+<link rel="alternate" hreflang="ja" href="https://river.yoso.one/ja/t/21/">
+<link rel="alternate" hreflang="fr" href="https://river.yoso.one/fr/t/21/">
+<link rel="alternate" hreflang="x-default" href="https://river.yoso.one/t/21/">
+<meta name="author" content="Yoso">
+<meta property="og:site_name" content="River 川">
+<meta property="og:type" content="article">
+<meta property="og:title" content="L’autre · River 川">
+<meta property="og:description" content="Guéris-toi pour guérir les autres, guéris les autres pour te guérir. Il n’y a pas d’autre. — Yoso">
+<meta property="og:url" content="https://river.yoso.one/fr/t/21/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:image" content="https://river.yoso.one/about.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Yoso de profil, en silhouette devant une fenêtre lumineuse">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://river.yoso.one/#site", "name": "River 川", "url": "https://river.yoso.one/", "description": "Short texts that move like a quiet river: fragments of a daily practice, read slowly, one after another.", "inLanguage": ["en", "ja", "fr"], "author": {"@type": "Person", "name": "Yoso", "url": "https://hub.yoso.one", "sameAs": ["https://hub.yoso.one", "https://one.yoso.one"]}}, {"@type": "CreativeWork", "name": "L’autre", "text": "Guéris-toi pour guérir les autres,\nguéris les autres pour te guérir.\nIl n’y a pas d’autre.", "url": "https://river.yoso.one/fr/t/21/", "inLanguage": "fr", "author": {"@type": "Person", "name": "Yoso", "url": "https://hub.yoso.one", "sameAs": ["https://hub.yoso.one", "https://one.yoso.one"]}, "isPartOf": {"@id": "https://river.yoso.one/#site"}, "translationOfWork": {"@type": "CreativeWork", "name": "The other", "url": "https://river.yoso.one/t/21/", "inLanguage": "en"}}]}</script>
+<script>document.documentElement.classList.add("js")</script>
+<style>.js .pre{display:none}</style>
+<!-- /seo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one quiet column; the home page is a running index like a river's course, each text sits alone on its own page */
+:root{
+  --ground:#EEEDE8; --paper:#F6F5F1; --ink:#1C1C1A; --ink-2:#3A3A36; --muted:#5A5A55; --rule:#D3D1CA; --accent:#2F3E5C; --gold:#E1BA4B; --gold-ink:#9C761C; --btn:#4A4944; --btn-ink:#F6F5F1; --glow:rgba(225,186,75,.28);
+  --display:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',Georgia,serif;
+  --body:'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',system-ui,sans-serif;
+  --mono:'IBM Plex Mono','Zen Kaku Gothic New',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ground:#181816; --paper:#20201D; --ink:#ECEBE5; --ink-2:#C9C8C1; --muted:#9A998F; --rule:#34332F; --accent:#A9B8D6; --gold:#E1BA4B; --gold-ink:#E1BA4B; --btn:#C9C8C1; --btn-ink:#181816; --glow:rgba(225,186,75,.22); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --ground:#181816; --paper:#20201D; --ink:#ECEBE5; --ink-2:#C9C8C1; --muted:#9A998F; --rule:#34332F; --accent:#A9B8D6; --gold:#E1BA4B; --gold-ink:#E1BA4B; --btn:#C9C8C1; --btn-ink:#181816; --glow:rgba(225,186,75,.22); color-scheme:dark}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7}
+:lang(ja){line-break:strict;word-break:normal}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+/* Family mark: centred at the top of every Yoso site, linking to the hub */
+.family-mark{display:block;width:48px;margin:24px auto 0;line-height:0}
+.family-mark img{display:block;width:48px;height:48px}
+[tabindex="-1"]:focus{outline:none}
+/* Arriving at the list from 'Read the texts': the heading glows gold and fades */
+.read-h.arrive{animation:read-gold 2.6s ease-out both}
+@media (prefers-reduced-motion:reduce){.read-h.arrive{animation:none;color:var(--gold-ink)}}
+/* Text links show keyboard focus by turning gold, not with an outline box */
+.family-mark:focus-visible,.mark:focus-visible,.about-link:focus-visible,.lang button:focus-visible,
+.index a:focus-visible,nav.pager a:focus-visible,.getbook a:focus-visible,footer.site a:focus-visible,.bp .back a:focus-visible{outline:none}
+.mark:focus-visible,.about-link:focus-visible,.lang button:focus-visible,nav.pager a:focus-visible,
+.getbook a:focus-visible,footer.site a:focus-visible,.bp .back a:focus-visible{color:var(--gold-ink)}
+.family-mark:focus-visible img{filter:drop-shadow(0 0 6px rgba(225,186,75,.7))}
+header.site{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:32px 24px}
+.mark{font-family:var(--display);font-size:26px;letter-spacing:.08em;text-decoration:none;color:var(--ink)}
+.mark span{color:var(--muted);margin-left:.35em}
+.head-right{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.byline{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lang{display:inline-flex;align-items:center;gap:2px;padding-left:18px;border-left:1px solid var(--rule)}
+.lang button{font:inherit;font-family:var(--mono);font-size:12px;letter-spacing:.12em;min-height:44px;min-width:40px;padding:0 8px;border:0;background:transparent;color:var(--muted);cursor:pointer;text-decoration:none;text-underline-offset:6px}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px}
+
+/* Home */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.read-h{margin:0;padding-block:48px 8px;font-family:var(--display);font-weight:400;font-size:26px;line-height:1.2}
+.intro{padding-block:40px 44px;border-bottom:1px solid var(--rule)}
+.intro h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.intro h1 .kanji{display:inline-block;margin-left:.15em;color:var(--muted)}
+.intro p{margin:0;max-width:22em;font-family:var(--display);font-size:clamp(22px,5.5vw,28px);line-height:1.5;color:var(--ink);text-wrap:balance}
+.intro p:lang(ja){font-size:clamp(20px,2.8vw,28px);line-height:1.8}
+.index{list-style:none;margin:0;padding:0 0 64px;columns:2 320px;column-gap:64px}
+.index li{break-inside:avoid;border-bottom:1px solid var(--rule)}
+.index a{display:flex;gap:20px;align-items:baseline;padding:18px 0;text-decoration:none;color:var(--ink);min-height:44px}
+.index .t{min-width:0;font-family:var(--display);font-size:20px;line-height:1.4;transition:color .35s ease}
+.index a:hover .t,.index a:focus-visible .t{color:var(--gold-ink)}
+/* The text just read: a soft gold glow that fades as you arrive back at the list */
+.index a.just-read{animation:read-glow 2.6s ease-out both}
+.index a.just-read .t{animation:read-gold 2.6s ease-out both}
+@keyframes read-glow{0%{background:linear-gradient(90deg,rgba(225,186,75,0),rgba(225,186,75,.22) 30%,rgba(225,186,75,0) 100%) -100% 0/200% 100% no-repeat}45%{background:linear-gradient(90deg,rgba(225,186,75,0),rgba(225,186,75,.22) 30%,rgba(225,186,75,0) 100%) 100% 0/200% 100% no-repeat}100%{background:linear-gradient(90deg,rgba(225,186,75,0),rgba(225,186,75,0) 30%,rgba(225,186,75,0) 100%) 100% 0/200% 100% no-repeat}}
+@keyframes read-gold{0%,55%{color:var(--gold-ink)}100%{color:var(--ink)}}
+@media (prefers-reduced-motion:reduce){.index .t{transition:none}.index a.just-read,.index a.just-read .t{animation:none}.index a.just-read .t{color:var(--gold-ink)}}
+
+.about-link{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;color:var(--muted)}
+.about-link:hover{color:var(--ink)}
+.about-link[aria-current="page"]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+
+/* About */
+.about{display:flex;flex-wrap:wrap;gap:48px 64px;align-items:center;padding-block:56px 88px;border-top:1px solid var(--rule)}
+.about figure{flex:0 0 auto;width:min(333px,100%);margin:0 auto}
+@media (min-width:720px){.about figure{margin:0}}
+/* Side by side: the photo's top meets the top of the 'R' that opens the first paragraph
+   (heading line 1.2 em + its 24px margin + 10px from the paragraph's line top to the capital) */
+@media (min-width:820px){.about{align-items:flex-start}.about figure{margin-top:calc(clamp(34px,5vw,48px) * 1.2 + 34px)}}
+.about figcaption{margin-top:12px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.about img{display:block;width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.about .copy{flex:1 1 360px;min-width:0;max-width:34em}
+.about h1{margin:0 0 24px;font-family:var(--display);font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.2}
+.about p{margin:0;font-size:18px;line-height:1.95;color:var(--ink-2)}
+.about .about-next{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+/* More specific than '.about .copy p+p', which was shrinking this gap */
+.about .copy .about-next{margin-top:56px}
+.about .copy p+p{margin-top:1.1em}
+.about p:lang(ja){font-size:17px;line-height:2.1}
+
+/* Text page */
+.piece{min-height:calc(100svh - 260px);display:flex;flex-direction:column;justify-content:center;padding-block:64px 80px;border-top:1px solid var(--rule)}
+.piece-inner{width:fit-content;max-width:100%;margin:0 auto;text-align:center}
+/* Each text: the name in type below (no seal). .piece-title is kept for when titles return. */
+.piece-title{margin:0 0 2.2em;font-weight:400;font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.piece-title:lang(ja){font-size:14px;letter-spacing:.12em;text-transform:none}
+.piece-sign{margin:2.4em 0 0;font-family:var(--display);font-size:15px;letter-spacing:.12em;color:var(--muted)}
+.verse{margin:0;font-family:var(--display);font-size:clamp(22px,5.5vw,28px);line-height:1.75;color:var(--ink);text-wrap:pretty}
+.verse:lang(ja){font-size:clamp(20px,3vw,27px);line-height:1.9;letter-spacing:.04em}
+.verse .stanza+.stanza{margin-top:1.4em}
+.verse .line{display:block;text-wrap:balance}
+.verse.long{font-size:clamp(18px,2.2vw,24px)}
+.verse.longer{font-size:clamp(16px,1.8vw,20px)}
+.sign{margin:44px 0 0;font-size:14px;letter-spacing:.12em;color:var(--muted);line-height:0}
+.sign img{display:inline-block;width:auto;height:96px}
+.sign .sig-dark{display:none}
+/* The About page's photo rule (.about img) must not reach the signature. */
+.about .sign img{width:38px;height:204px;max-width:none;aspect-ratio:auto;object-fit:fill;border-radius:0}
+.about .sign .sig-light{display:inline-block}
+.sig-name{display:block;margin-top:14px;line-height:1.4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sign .sig-light{display:none}:root:not([data-theme="light"]) .sign .sig-dark{display:inline-block}}
+:root[data-theme="dark"] .sign .sig-light{display:none}:root[data-theme="dark"] .sign .sig-dark{display:inline-block}
+.piece{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hint{display:none;width:100%;margin:0;text-align:center;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--muted)}
+@media (hover:none) and (pointer:coarse){.hint{display:block}}
+nav.pager{display:grid;grid-template-columns:1fr auto 1fr;gap:16px 32px;align-items:center;padding-block:28px;border-top:1px solid var(--rule);font-size:15px}
+nav.pager .hint{grid-column:1/-1}
+nav.pager .prev{justify-self:start}
+nav.pager .next{justify-self:end;text-align:right}
+nav.pager .mid{justify-self:center;text-align:center}
+nav.pager a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;max-width:100%}
+nav.pager .mid{color:var(--accent)}
+nav.pager a{transition:color .3s ease}
+nav.pager a:hover{color:var(--gold-ink)}
+@media (prefers-reduced-motion:reduce){nav.pager a{transition:none}}
+/* Book promo (top of the home page) */
+.book{display:flex;flex-wrap:wrap;gap:36px 64px;align-items:center;justify-content:center;padding-block:40px 56px;border-bottom:1px solid var(--rule)}
+.book .cover{position:relative;left:-3px;flex:0 0 auto;width:min(260px,52vw);margin:0 auto;line-height:0}
+.book .copy{flex:0 1 30em;min-width:0}
+.book .kicker{margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.book h2{margin:0 0 16px;font-family:var(--display);font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.15}
+.book h2 .kanji{margin-left:.2em;color:var(--muted)}
+.book p{margin:0;color:var(--ink-2);font-size:18px}
+.book .meta{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.book .get{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.book .get a{display:inline-flex;flex-direction:column;justify-content:center;min-height:52px;padding:8px 22px;border:1px solid var(--rule);border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;letter-spacing:.06em;line-height:1.35}
+.book .get a.primary{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}
+.book .get a small{font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.book .get a.primary small{color:var(--btn-ink);opacity:.75}
+.book .get a:hover{border-color:var(--gold-ink);color:var(--ink)}
+.book .get a.primary:hover{background:var(--gold);border-color:var(--gold);color:#1C1C1A;box-shadow:0 0 0 4px var(--glow),0 6px 22px -6px var(--glow)}
+.book .get a.primary:hover small{color:#1C1C1A}
+@media (min-width:720px){.book .cover{margin:0}}
+@media (max-width:560px){.book{text-align:center}.book .copy{margin:0 auto}.book .get a{flex:1 1 140px}}
+/* Download page (#book) */
+.book .cover{transition:transform .2s ease}
+.book .cover:hover{transform:translateY(-3px)}
+.bp{max-width:30em;margin:0 auto;padding-block:48px 64px;border-top:1px solid var(--rule);text-align:center}
+.bp-cover{position:relative;left:-3px;display:block;width:min(230px,62vw);margin:0 auto;line-height:0}
+.bp-cover img,.book .cover img{display:block;width:100%;height:auto;aspect-ratio:5/8;border-radius:1px 3px 3px 1px;outline:1px solid rgba(0,0,0,.07);outline-offset:-1px;box-shadow:2px 2px 0 -1px #F6F5F1,2px 2px 0 0 #CFCCC4,4px 4px 0 -1px #F6F5F1,4px 4px 0 0 #CFCCC4,6px 6px 0 -1px #F6F5F1,6px 6px 0 0 #CFCCC4,0 26px 40px -16px rgba(0,0,0,.38),0 10px 18px -12px rgba(0,0,0,.25)}
+.bp-cover::before,.book .cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7%;z-index:1;pointer-events:none;border-radius:1px 0 0 1px;background:linear-gradient(90deg,rgba(0,0,0,.16),rgba(0,0,0,.04) 45%,rgba(255,255,255,.35) 60%,rgba(0,0,0,0))}
+.bp h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bp .meta{margin:26px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.bp .grp{margin-top:40px}
+.bp .opts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:40px}
+.bp .opt{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;font:inherit;font-size:14px;color:var(--muted);background:transparent;border:1px solid var(--rule);border-radius:8px;cursor:pointer}
+.bp .opt:hover,.bp .opt[aria-expanded="true"],.bp .opt:has(input:checked){color:var(--ink);border-color:var(--gold-ink)}
+.bp .opt input{width:15px;height:15px;margin:0;accent-color:var(--ink)}
+.bp .opt:focus-visible,.bp .opt:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.bp .chev{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.bp .opt[aria-expanded="true"] .chev{transform:translateY(1px) rotate(-135deg)}
+.bp .panel{margin-top:16px}
+.bp .panel[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.bp .chev{transition:none}}
+.bp .lbl{display:block;margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.bp .r2{margin-top:10px}
+.bp .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:stretch}
+.chip{min-height:44px;min-width:72px;padding:0 14px;font:inherit;font-size:14px;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:8px;cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--rule)}
+.chip[aria-pressed="true"]{color:var(--ink);border-color:var(--gold-ink)}
+.bp .amt{display:flex;flex:0 1 150px;min-width:120px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);overflow:hidden}
+.bp .amt span{display:grid;place-items:center;padding-left:14px;color:var(--muted)}
+.bp .amt input{flex:1;min-width:0;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;padding:0 14px 0 6px}
+.bp .amt:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.bp .amt input:focus-visible{outline:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;font:inherit;font-size:15px;letter-spacing:.06em;color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:8px;text-decoration:none;cursor:pointer;transition:background .35s ease,border-color .35s ease,color .35s ease,box-shadow .35s ease}
+.btn:hover{border-color:var(--gold-ink);color:var(--ink)}
+.btn.primary{background:var(--btn);border-color:var(--btn);color:var(--btn-ink)}
+.btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#1C1C1A;box-shadow:0 0 0 4px var(--glow),0 6px 22px -6px var(--glow)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+.bp .tick{display:inline-flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;color:var(--ink)}
+.bp .tick input{width:18px;height:18px;margin:0;accent-color:var(--ink)}
+.bp .tick input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bp .em{max-width:320px;margin:0 auto}
+.bp .em input{width:100%;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:0 16px;text-align:center}
+.bp .em input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bp .get a{min-width:120px}
+.bp .note{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.bp .err{margin:10px 0 0;font-size:14px;color:#A33A2A}
+.bp .done{margin:16px 0 0;font-size:15px;color:var(--ink)}
+.bp .err:empty,.bp .done:empty{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .bp .err{color:#E59A8C}}
+.flash{margin:24px auto 0;max-width:26em;padding:12px 16px;border-radius:3px;background:var(--paper);color:var(--ink);font-size:15px}
+.flash.bad{color:#A33A2A}
+.bp .back{margin:48px 0 0;font-size:14px}
+.bp .back a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+@media (prefers-reduced-motion:reduce){.book .cover{transition:none}.book .cover:hover{transform:none}}
+/* Contact */
+.contact{max-width:34em;margin:0 auto;padding-block:56px 72px;border-top:1px solid var(--rule)}
+.contact h1{margin:0 0 16px;font-family:var(--display);font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.2}
+.contact .lead{margin:0 0 28px;color:var(--ink-2);font-size:18px}
+.contact form{display:grid;gap:8px}
+.contact label{margin-top:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.contact input,.contact textarea{width:100%;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:10px 12px}
+.contact textarea{resize:vertical;line-height:1.6}
+.contact input:focus-visible,.contact textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.contact .c-row{margin-top:18px}
+.contact .note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.contact .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact .btn[disabled]{opacity:.6;cursor:default}
+.contact .c-join{display:flex;gap:10px;align-items:center;margin-top:16px;font-size:15px;letter-spacing:0;color:var(--ink-2);cursor:pointer}
+.contact .c-join input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--ink)}
+.contact .c-ts{margin-top:12px}
+.contact .c-ts:empty{display:none}
+.contact .c-msg{margin:14px 0 0;min-height:1.4em;font-size:15px;color:var(--ink)}
+.contact .c-msg.bad{color:#A33A2A}
+/* Mailing list */
+.list{display:flex;flex-wrap:wrap;gap:20px 56px;align-items:end;justify-content:space-between;padding-block:48px;border-top:1px solid var(--rule)}
+.list>div{flex:1 1 260px}
+.list h2{margin:0 0 8px;font-family:var(--display);font-weight:400;font-size:26px}
+.list p{margin:0;color:var(--ink-2)}
+.list form{flex:1 1 320px;max-width:460px;display:grid;gap:8px}
+.list label{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.list-row{display:flex;flex-wrap:wrap;gap:8px}
+.list-row input{flex:1 1 200px;min-width:0;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:0 12px}
+.list-row input::placeholder{color:var(--muted)}
+.list-row input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.list-row button{min-height:44px;padding:0 20px;font:inherit;font-size:14px;letter-spacing:.06em;color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:8px;cursor:pointer;transition:color .35s ease,border-color .35s ease}
+.list-row button:hover{color:var(--ink);border-color:var(--gold-ink)}
+.list .list-note{font-size:13px;color:var(--muted)}
+.mt-note{margin:0;padding-block:20px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted);text-align:center}
+.getbook{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0;padding-block:8px 32px;text-align:center}
+.getbook a{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:0 18px;border:1px solid var(--rule);border-radius:8px;transition:color .35s ease,border-color .35s ease;font-size:13px;letter-spacing:.06em;color:var(--muted);text-decoration:none}
+.getbook a span{font-family:var(--mono);font-size:12px;letter-spacing:.12em;opacity:.8}
+.getbook a:hover{color:var(--ink);border-color:var(--gold-ink)}
+.foot-donate{color:inherit}
+.foot-donate:hover{color:var(--accent)}
+footer.site{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-block:32px 48px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+@media (max-width:560px){nav.pager{grid-template-columns:1fr 1fr}nav.pager .mid{grid-column:1/-1;grid-row:3}}
+@media (prefers-reduced-motion:no-preference){.piece-inner{animation:rise .6s ease both}@keyframes rise{from{opacity:.0001;transform:translateY(8px)}to{opacity:1;transform:none}}}
+/* == Yoso family type system (see yoso-microsites skill) == */
+.about h1,
+.book h2,
+.contact h1{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:500;font-style:normal;font-size:clamp(34px,5vw,48px);line-height:1.2;letter-spacing:normal;text-transform:none}
+.read-h,
+.list h2{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:500;font-style:normal;font-size:26px;line-height:1.25;letter-spacing:normal;text-transform:none}
+.mark,
+.index .t{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:500;font-style:normal;font-size:20px;line-height:1.3;letter-spacing:.02em;text-transform:none}
+.verse{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:400;font-style:normal;font-size:clamp(22px,5.5vw,28px);line-height:1.7;letter-spacing:normal}
+.intro p{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:400;font-style:normal;font-size:clamp(20px,4.5vw,24px);line-height:1.6;letter-spacing:normal}
+.about p,
+.book p,
+.contact .lead{font-family:'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',system-ui,sans-serif;font-weight:400;font-style:normal;font-size:18px;line-height:1.85;letter-spacing:normal}
+nav.pager,
+.flash,
+.bp .err,
+.bp .done,
+.contact .c-join,
+.contact .c-msg,
+.list .list-note,
+.contact .note,
+.bp .note,
+.mt-note{font-family:'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic',system-ui,sans-serif;font-weight:400;font-style:normal;font-size:15px;line-height:1.6;letter-spacing:normal;text-transform:none}
+.byline,
+.lang button,
+.about-link,
+.about figcaption,
+.piece-title,
+.piece-sign,
+.hint,
+.book .kicker,
+.book .meta,
+.bp .meta,
+.bp .lbl,
+.contact label,
+.list label,
+.getbook a span{font-family:'IBM Plex Mono','Zen Kaku Gothic New',ui-monospace,Menlo,monospace;font-weight:400;font-style:normal;font-size:12px;line-height:1.5;letter-spacing:.14em;text-transform:uppercase}
+.btn,
+.book .get a,
+.bp .opt,
+.chip,
+.list-row button,
+.getbook a{font-family:'IBM Plex Mono','Zen Kaku Gothic New',ui-monospace,Menlo,monospace;font-weight:500;font-style:normal;font-size:12px;line-height:1;letter-spacing:.14em;text-transform:uppercase}
+a{color:var(--gold-ink);text-decoration-color:currentColor;text-underline-offset:3px}
+:root{--gold-ink:#86641A}
+.index a,nav.pager a,.btn,.book .get a,.getbook a,.mark{color:inherit}
+footer.site{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-top:0;padding:20px 0 48px;border-top:1px solid var(--rule);font-family:'IBM Plex Mono','Zen Kaku Gothic New',ui-monospace,Menlo,monospace;font-weight:400;font-size:12px;line-height:1.6;letter-spacing:.06em;text-transform:none;color:var(--muted)}
+footer.site p{margin:0}
+footer.site a{color:inherit;text-decoration:underline;text-decoration-color:currentColor;text-underline-offset:3px;text-decoration-thickness:1px}
+footer.site a:hover,
+.lang button:hover,
+.about-link:hover,
+.mark:hover,
+nav.pager a:hover,
+.foot-donate:hover,
+.index a:hover .t{color:var(--gold-ink)}
+.about-link[aria-current="page"],
+.lang button[aria-pressed="true"]{text-decoration:underline;text-decoration-color:var(--gold-ink);text-decoration-thickness:1px;text-underline-offset:6px}
+.btn.primary:hover,
+.book .get a.primary:hover{background:var(--gold);border-color:var(--gold);color:#1C1C1A;opacity:1}
+.btn:hover,
+.book .get a:hover,
+.bp .opt:hover,
+.chip:hover,
+.list-row button:hover,
+.getbook a:hover{border-color:var(--gold-ink);color:inherit}
+/* == end family type system == */
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <a class="family-mark" href="#home"><img src="images/yoso-mark.png" alt="River home" width="48" height="48"></a>
+  <header class="site">
+    <a class="mark" href="#home">River<span lang="ja">川</span></a>
+    <div class="head-right">
+      <a class="about-link" id="about-link" href="#about">About</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="btn-en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" id="btn-fr" lang="fr" aria-pressed="false">FR</button>
+        <button type="button" id="btn-ja" lang="ja" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+  </header>
+  <main id="view"><!-- prerender: made by build_pages.py --><div class="pre"><article class="piece"><h1 class="vh">L’autre</h1><div class="piece-inner"><p class="verse"><span class="stanza" style="display:block"><span class="line">Guéris-toi pour guérir les autres,</span><span class="line">guéris les autres pour te guérir.</span><span class="line">Il n’y a pas d’autre.</span></span></p><p class="piece-sign">Yoso</p></div></article><nav class="pager"><a class="prev" href="https://river.yoso.one/fr/t/69/">← Le vœu</a><a class="mid" href="https://river.yoso.one/fr/">↑ Tous les textes</a><a class="next" href="https://river.yoso.one/fr/t/6/">Je m&#x27;abandonne au courant →</a></nav></div><!-- /prerender --></main>
+  <!-- Mailing list: one Buttondown list for all Yoso sites; readers choose their newsletters, each one a tag. -->
+  <section class="list" aria-labelledby="list-h">
+    <div>
+      <h2 id="list-h">Mailing list</h2>
+      <p id="list-p">New texts by email, now and then.</p>
+    </div>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/yoso" method="post" target="_blank">
+      <label for="list-email" id="list-label">Email address</label>
+      <div class="list-row">
+        <input id="list-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <button type="submit" id="list-btn">Subscribe</button>
+      </div>
+      <!-- Newsletter choice: each ticked box becomes a Buttondown tag. Shown after the email step by assets/list-choice.js. -->
+      <fieldset class="list-choice" data-list-choice>
+        <legend>Which newsletters would you like?</legend>
+        <label class="lc-box"><input type="checkbox" name="tag" value="one"><span><span class="lc-name">One</span><span class="lc-desc">Notes, essays and research from one.yoso.one</span></span></label>
+        <label class="lc-box"><input type="checkbox" name="tag" value="yosokuro"><span><span class="lc-name">Yosokuro</span><span class="lc-desc">Black-and-white photographs of Japan</span></span></label>
+        <label class="lc-box"><input type="checkbox" name="tag" value="shinsei"><span><span class="lc-name">Shinsei</span><span class="lc-desc">New paintings, scrolls and exhibitions</span></span></label>
+        <label class="lc-box"><input type="checkbox" name="tag" value="river" checked><span><span class="lc-name">River</span><span class="lc-desc">New short texts</span></span></label>
+        <label class="lc-box"><input type="checkbox" name="tag" value="on"><span><span class="lc-name">On</span><span class="lc-desc">Each numbered issue of the magazine</span></span></label>
+      </fieldset>
+      <input type="hidden" name="embed" value="1">
+      <p class="list-note" id="list-note">Sent through Buttondown. Confirm by email; unsubscribe any time.</p>
+      <p class="list-note"><a href="feed.xml" id="list-rss">Or follow by RSS</a></p>
+    </form>
+  </section>
+  <p class="mt-note" id="mt-note" hidden></p>
+  <footer class="site">
+    <span id="foot-l">&copy; 2026 <a class="hub-link" href="https://hub.yoso.one">Yoso</a> · Miyazaki, Japan</span>
+    <span><a class="foot-donate" id="foot-contact" href="#contact">Contact</a> · <a class="foot-donate" id="foot-donate" href="https://donate.yoso.one/?for=river">Donate</a> · <span class="version" data-version>Beta 0.60</span></span>
+  </footer>
+</div>
+
+<script src="assets/book.js?v=0.47"></script>
+<script>
+// First version of each draft in River 川/Desk/Draft, in file order. English as written; Japanese translations (ja) for review.
+const TEXTS = [
+ {n:0, t:"A quiet sea of abstraction", v:"Before reaching the shore,\nin the quiet sea of abstraction;\nseize the mind.",
+  tj:"抽象の静かな海", vj:"岸にたどり着く前に、\n抽象の静かな海で、\n心をつかめ。"},
+ {n:5, t:"Submissiveness", v:"Submissiveness,\nalien to the shining soul,\nbreathing union is.",
+  tj:"服従", vj:"服従、\n輝く魂には無縁のもの、\n息づく合一こそが在る。"},
+ {n:18, t:"Present, mindful now", v:"Present, mindful now.\nPeaceful heart, a quiet mind.\nHarmony’s embrace.",
+  tj:"今ここに", vj:"今ここに、気づきとともに。\n穏やかな心、静かな精神。\n調和の抱擁。"},
+ {n:20, t:"Boundless", v:"Hands in prayer,\nI bow respectfully to each cell in my body,\nand to the life in you.",
+  tj:"果てしなく", vj:"手を合わせ、\n私の体のひとつひとつの細胞に、\nそしてあなたの中の命に、敬意をもって礼をする。"},
+ {n:2, t:"Wind’s natural soul", v:"Wind’s natural soul…\nLeading me into the unknown…\nTranscendental flow.",
+  tj:"風の自然な魂", vj:"風の自然な魂…\n私を未知へと導く…\n超越の流れ。"},
+ {n:22, t:"First love, then form", v:"First love, then form.",
+  tj:"まず愛、そして形", vj:"まず愛、そして形。"},
+ {n:1, t:"To feel with opened eyes", v:"To feel with opened eyes,\nto listen with the heart,\nto speak with truth.",
+  tj:"開いた目で感じ", vj:"開いた目で感じ、\n心で聴き、\n真実をもって語る。"},
+ {n:7, t:"Spring energy", v:"Spring energy,\nblessing our hearts with auspicious light.\nEach blossom, a vow of harmony.\nWith gratitude, I am humbled by your transience.",
+  tj:"春のエネルギー", vj:"春のエネルギー、\n吉兆の光で私たちの心を祝福する。\nひとつひとつの花は、調和への誓い。\n感謝とともに、あなたの儚さに頭を垂れる。"},
+ {n:3, t:"Breathe in", v:"Breathe in…\nBreathe out…\nThe energy that connects all forms…\nInfinite chains of chemical reactions…\nTrillions of cells living within…\nWhat am I?",
+  tj:"息を吸う", vj:"息を吸う…\n息を吐く…\nすべての形をつなぐエネルギー…\n果てしなく連なる化学反応…\n内に生きる何兆もの細胞…\n私とは何か？"},
+ {n:4, t:"Kind loving love", v:"Kind loving love,\nKind loving love,\nKind loving love.",
+  tj:"優しく慈しむ愛", vj:"優しく慈しむ愛、\n優しく慈しむ愛、\n優しく慈しむ愛。"},
+ {n:69, t:"The vow", v:"With each blossom,\nI vow to dedicate myself to the prosperity and harmony of sentience.",
+  tj:"誓い", vj:"花ひとつひとつに、\n生きとし生けるものの繁栄と調和に、この身を捧げることを誓う。"},
+ {n:21, t:"The other", v:"Heal yourself to heal others,\nheal others to heal yourself.\nThere is no other.",
+  tj:"他者", vj:"自らを癒して、他者を癒す。\n他者を癒して、自らを癒す。\n他者など、いない。"},
+ {n:6, t:"I surrender to the flow", v:"I surrender to the flow…\nReaching the depths of my heart…\nUnion’s Embrace.",
+  tj:"流れに身をゆだねる", vj:"流れに身をゆだねる…\n心の奥深くに届き…\n合一の抱擁。"},
+ {n:64, t:"Thank you", v:"Thank you for always being by my side.\nWith you, my heart flows like a tranquil river.",
+  tj:"ありがとう", vj:"いつもそばにいてくれて、ありがとう。\nあなたといると、心は穏やかな川のように流れます。"},
+ {n:24, t:"Flirt", v:"Flirting with death…\nThere is no presence without breath.",
+  tj:"戯れ", vj:"存在そのものは…\n死と戯れながら…\n息なくして、存在はない。"},
+ {n:50, t:"Intrinsic wisdom", v:"Intrinsic wisdom,\nif only we listened.",
+  tj:"変わらぬ叡智", vj:"生そのものが、知である！\n永遠の叡智、\n耳を傾けさえすれば。"},
+ {n:25, t:"Modern times", v:"Scanning for knowledge,\nseeking distractions,\nfearing impulse.",
+  tj:"現代", vj:"知識を探し回り、\n気晴らしを求め、\n衝動を恐れる。"},
+ {n:32, t:"Your mind is your home", v:"Your mind is your home.\nBring it light,\nbring it air,\nbring it love,\nbring it you.",
+  tj:"心は家", vj:"心は、あなたの家。\n光を、\n風を、\n愛を、\nそして、あなた自身を。"},
+ {n:54, t:"A voice", v:"Finally, a voice.\nAll is light,\nTo those who awake.",
+  tj:"声", vj:"ついに、ひとつの声。\nすべては光、\n目覚める者に。"},
+ {n:102, t:"What is the time", v:"There is a time in the day,\nwhen the sun watches the moon;\nWhat is the time?",
+  tj:"どんな時", vj:"一日のうちには、\n太陽が月を見つめる時がある。\nそれは、どんな時？"},
+ {n:33, t:"Fragments", v:"Fragments of consciousness?\nBreathing harmony.",
+  tj:"断片", vj:"意識の断片？\n調和を呼吸する。"},
+ {n:106, t:"Shadows", v:"The light reveals the shadows of the ego.",
+  tj:"影", vj:"光は、自我の影を照らし出す。"},
+ {n:111, t:"Mind the gap", v:"The space between thoughts,\nthe gap between each breath.\nEver closer to death.",
+  tj:"間", vj:"思いと思いのあいだの空間、\n息と息のあいだの隙間。\n死に、より近く。"},
+ {n:112, t:"The bow", v:"The gift of presence,\nthat honours your essence.",
+  tj:"礼", vj:"本質という贈り物、\nあなたの存在に敬意をこめて。"},
+ {n:19, t:"Above knowledge", v:"Above knowledge, integrity,\nbeyond judgement,\nawakening.",
+  tj:"知識の上に", vj:"知識の上に、誠実さ、\n判断を超えて、\n目覚め。"},
+ {n:114, t:"Intention", v:"Cultivate intention,\nas seeds that feed your imagination.",
+  tj:"志", vj:"志を育てよ、\n想像力を養う種のように。"},
+ {n:294, t:"Dragon Chest", v:"New moon rising —\nthe dragon they came to slay,\nasleep in his chest",
+  tj:"龍の胸", vj:"新月が昇る——\n彼らが討ちに来た龍は\n彼の胸に眠る"},
+ {n:318, t:"Listen", v:"At the gates of consciousness,\nlisten.",
+  tj:"聴く", vj:"意識の門で、\n耳を澄ませて。"},
+ {n:321, t:"Swallow the flesh", v:"To recognise the desires\nthat feed our needs.\nTo bite the apple,\nto swallow the flesh.",
+  tj:"果肉を呑む", vj:"私たちの必要を満たす\n欲望に気づくこと。\n林檎をかじり、\nその果肉を呑み込むこと。"},
+ {n:27, t:"One", v:"Becoming One.\nBeing One.\nAll is One.",
+  tj:"ひとつ", vj:"ひとつになる。\nひとつである。\nすべては、ひとつ。"},
+ {n:30, t:"Do not", v:"Do not love Love,\nbe love,\nsimply love.",
+  tj:"なかれ", vj:"愛を愛するなかれ、\n愛であれ、\nただ、愛せよ。"},
+ {n:31, t:"The spring awakes", v:"The spring awakens,\ngolden heart,\npure Consciousness.",
+  tj:"春が目覚める", vj:"春が目覚める、\n黄金の心、\n純粋な意識。"},
+ {n:55, t:"Do not judge", v:"Do not judge your experiences,\nunion of presence, past and future;\nAll there is is now.",
+  tj:"裁かずに", vj:"自らの経験を裁かずに、\n今と、過去と、未来がひとつに結ばれる。\nあるのは、ただ今だけ。"},
+ {n:113, t:"Harvest moon", v:"Harvest moon,\nbright in the East,\nbefore dawn, a cold wind.",
+  tj:"名月", vj:"名月や\n東の空に明るく\n夜明け前、冷たい風"},
+ {n:320, t:"Open my chest", v:"Open my chest,\nsutures of a past reality.\nReveal the mask\nand set me free.",
+  tj:"胸を開いて", vj:"胸を開いて、\n過ぎ去った現実の縫い目を。\n仮面をあらわにし、\n私を解き放って。"},
+ {n:23, t:"Death is clemency", v:"There is no greater shock in life than birth,\nunable to survive alone,\nwe invest in independence.\nDeath is clemency.",
+  tj:"死は慈悲", vj:"人生で、生まれること以上の衝撃はない。\nひとりでは生きられず、\n私たちは自立に身を投じる。\n死は慈悲。"}
+];
+
+const UI = {
+  en: { intro:"Short texts that move like a quiet river: fragments of a daily practice, read slowly, one after another.",
+        all:"All texts", about:"About", aboutTitle:"About River", place:"Kougenji Temple, Kumamoto", credit:"Photograph by Qualishu", aboutAlt:"Yoso in profile, silhouetted against a bright window",
+        aboutText:"River 川 is a collection of short texts written in Miyazaki, Japan. Fragments and reflections of my daily practice – the mind: reflecting on the morning, meditation, the breath, the warmth of light, and the seasons.\n\nA few lines each, inspirations kept close to the moment they were written. To be read slowly, the way a calm river reflects the light, revealing our emotions from the one to the next.\n\nWishing you happiness and prosperity.\n\nGassho",
+        byline:"Yoso · Miyazaki", footL:"© 2026 Yoso · Miyazaki, Japan", footR:"Mind is home", sign:"Yoso", hint:"Swipe or tap to navigate" },
+  ja: { intro:"静かな川のように流れる、短い言葉たち。息のこと、愛のこと、春のこと、そして流れに身をゆだねること。",
+        all:"一覧へ", about:"このページについて", aboutTitle:"River 川について", place:"熊本・廣現寺", credit:"写真：Qualishu", aboutAlt:"明るい窓を背に、横顔のシルエットになったYoso",
+        aboutText:"「River 川」は、宮崎で書かれた短い言葉を集めたものです。日々の修行の断片と思索――心について。朝のこと、瞑想、呼吸、光のぬくもり、そして季節。\n\n数行ずつの言葉は、書かれた瞬間に近いままのひらめきです。穏やかな川が光を映すように、ひとつの感情から次の感情へと移ろいを映しながら、ゆっくりとお読みください。\n\nみなさまの幸せと繁栄をお祈りします。\n\n合掌",
+        byline:"Yoso · 宮崎", footL:"© 2026 Yoso · 宮崎", footR:"心は家", sign:"Yoso", hint:"スワイプまたはタップで移動" }
+};
+
+const FR = {"0": ["Une mer tranquille d’abstraction", "Avant d'atteindre le rivage,\ndans la mer tranquille de l'abstraction ;\nSaisis l'esprit."], "5": ["La soumission", "La soumission,\nétrangère à l'âme rayonnante,\nest l'union qui respire."], "18": ["Présent, attentif, maintenant", "Présent, attentif, maintenant.\nCœur paisible, esprit tranquille.\nL'étreinte de l'harmonie."], "20": ["Sans limites", "Mains jointes en prière,\nje m'incline avec respect devant chaque cellule de mon corps,\net devant la vie en toi."], "2": ["Âme naturelle du vent", "Âme naturelle du vent…\nMe menant vers l'inconnu…\nFlux transcendantal."], "22": ["D'abord l'Amour, puis la Forme", "D'abord l'Amour, puis la Forme."], "1": ["Ressentir les yeux ouverts", "Ressentir les yeux ouverts,\nécouter avec le cœur,\nparler avec vérité."], "7": ["Énergie du printemps", "Énergie du printemps,\nbénissant nos cœurs d’une lumière propice.\nChaque fleur, un vœu d’harmonie.\nAvec gratitude, ton éphémère me rend humble."], "3": ["Inspire", "Inspire…\nExpire…\nL'énergie qui relie toutes les formes…\nD'infinies chaînes de réactions chimiques…\nDes milliers de milliards de cellules vivant en moi…\nQue suis-je ?"], "4": ["Doux amour aimant", "Doux amour aimant,\nDoux amour aimant,\nDoux amour aimant."], "69": ["Le vœu", "À chaque fleur,\nje fais le vœu de me consacrer à la prospérité et à l’harmonie de tout être sensible."], "21": ["L’autre", "Guéris-toi pour guérir les autres,\nguéris les autres pour te guérir.\nIl n’y a pas d’autre."], "6": ["Je m'abandonne au courant", "Je m'abandonne au courant…\nAtteignant les profondeurs de mon cœur…\nL'étreinte de l'Union."], "64": ["Merci", "Merci d’être toujours à mes côtés.\nAvec toi, mon cœur coule comme une rivière paisible."], "23": ["La mort est clémence", "Il n’est pas de plus grand choc dans la vie que la naissance,\nincapables de survivre seuls,\nnous investissons dans l’indépendance.\nLa mort est clémence."], "50": ["Sagesse durable", "La vie elle-même est la connaissance !\nSagesse éternelle,\nsi seulement nous écoutions."], "24": ["Flirt", "L’existence elle-même…\nflirtant avec la mort…\nIl n’est pas de présence sans souffle."], "25": ["Les temps modernes", "À l’affût du savoir,\nen quête de distractions,\ncraignant l’impulsion."], "27": ["Un", "Devenir Un.\nÊtre Un.\nTout est Un."], "30": ["Ne pas", "N’aime pas l’Amour,\nsois amour,\naime, simplement."], "31": ["Le printemps s’éveille", "Le printemps s’éveille,\ncœur d’or,\npure Conscience."], "32": ["Ton esprit est ta demeure", "Ton esprit est ta demeure.\nApporte-lui la lumière,\napporte-lui l’air,\napporte-lui l’amour,\napporte-lui toi-même."], "54": ["Une voix", "Enfin, une voix.\nTout est lumière,\npour ceux qui s’éveillent."], "55": ["Ne juge pas", "Ne juge pas tes expériences,\nunion du présent, du passé et de l’avenir ;\nTout ce qui est, c’est maintenant."], "102": ["Quel est ce moment", "Il est un moment du jour,\noù le soleil regarde la lune ;\nQuel est ce moment ?"], "19": ["Au-dessus du savoir", "Au-dessus du savoir, l’intégrité,\nau-delà du jugement,\nl’éveil."], "33": ["Fragments", "Fragments de conscience ?\nRespirer l’harmonie."], "106": ["Ombres", "La lumière révèle les ombres de l’ego."], "111": ["L’intervalle", "L’espace entre les pensées,\nl’intervalle entre chaque souffle.\nPlus près de la mort."], "112": ["Le salut", "Le don de l’essence,\nqui honore ta présence."], "113": ["Lune des moissons", "Lune des moissons,\nbrillante à l’est,\navant l’aube, un vent froid."], "114": ["Intention", "Cultive l’intention,\ncomme des graines qui nourrissent ton imagination."], "294": ["Le dragon endormi", "Nouvelle lune qui se lève —\nle dragon qu’ils venaient terrasser,\nendormi dans sa poitrine"], "318": ["Écoute", "Aux portes de la conscience,\nécoute."], "321": ["Avaler la chair", "Reconnaître les désirs\nqui nourrissent nos besoins.\nMordre la pomme,\navaler la chair."], "320": ["Ouvre ma poitrine", "Ouvre ma poitrine,\nsutures d’une réalité passée.\nRévèle le masque\net libère-moi."]};
+
+UI.fr = {"intro": "Des textes courts qui coulent comme une rivière tranquille : sur le souffle, l'amour, le printemps et l'abandon au courant.", "all": "Tous les textes", "about": "À propos", "aboutTitle": "À propos de River", "place": "Temple Kougenji, Kumamoto", "credit": "Photographie de Qualishu", "aboutAlt": "Yoso de profil, en silhouette devant une fenêtre lumineuse", "aboutText": "River 川 est un recueil de textes courts écrits à Miyazaki, au Japon. Des fragments et des réflexions de ma pratique quotidienne – l’esprit : la réflexion sur le matin, la méditation, le souffle, la chaleur de la lumière et les saisons.\n\nQuelques lignes chacun, des inspirations gardées au plus près de l’instant où elles ont été écrites. À lire lentement, comme une rivière calme reflète la lumière, révélant nos émotions de l’une à l’autre.\n\nJe vous souhaite bonheur et prospérité.\n\nGassho", "byline": "Yoso · Miyazaki", "footL": "© 2026 Yoso · Miyazaki, Japon", "footR": "L'esprit est la demeure", "sign": "Yoso", "hint": "Balayez ou touchez pour naviguer"};
+
+// Newsletter-choice wording (assets/list-choice.js). Japanese and French are drafts for Yoso to check.
+const CHOICE = {
+  en: { legend:"Which newsletters would you like?", cont:"Continue", as:"Signing up as", change:"Change", none:"Tick at least one newsletter.",
+        d:{ one:"Notes, essays and research from one.yoso.one", yosokuro:"Black-and-white photographs of Japan", shinsei:"New paintings, scrolls and exhibitions", river:"New short texts", on:"Each numbered issue of the magazine" } },
+  ja: { legend:"どのニュースレターを受け取りますか？", cont:"次へ", as:"登録するアドレス：", change:"変更", none:"ニュースレターを一つ以上選んでください。",
+        d:{ one:"one.yoso.one のノート・エッセイ・研究", yosokuro:"日本を写した白黒写真", shinsei:"新しい絵画・掛軸・展示", river:"新しい短い言葉", on:"雑誌の各号" } },
+  fr: { legend:"Quelles lettres souhaitez-vous recevoir ?", cont:"Continuer", as:"Inscription de", change:"Modifier", none:"Cochez au moins une lettre.",
+        d:{ one:"Notes, essais et recherches de one.yoso.one", yosokuro:"Photographies du Japon en noir et blanc", shinsei:"Nouvelles peintures, rouleaux et expositions", river:"Nouveaux textes courts", on:"Chaque numéro du magazine" } }
+};
+// Mailing-list wording. Japanese and French are drafts for Yoso to check.
+const LIST = {
+  en: { h:"Mailing list", p:"New texts by email, now and then.", label:"Email address", btn:"Subscribe", note:"Sent through Buttondown. Confirm by email; unsubscribe any time.", rss:"Or follow by RSS" },
+  ja: { h:"メーリングリスト", p:"新しい言葉を、ときどきメールでお届けします。", label:"メールアドレス", btn:"登録", note:"配信はButtondownを通じて行います。確認メールで登録を完了してください。いつでも配信を停止できます。", rss:"RSSでも購読できます" },
+  fr: { h:"Liste de diffusion", p:"Les nouveaux textes par e-mail, de temps en temps.", label:"Adresse e-mail", btn:"S’abonner", note:"Envoi par Buttondown. Confirmation par e-mail ; désabonnement à tout moment.", rss:"Ou suivre par RSS" }
+};
+
+const browserLang = () => { const n = (navigator.language || '').toLowerCase(); return n.startsWith('ja') ? 'ja' : n.startsWith('fr') ? 'fr' : 'en'; };
+// Donations: the Cloudflare Worker in donate/ turns the amount into a Stripe
+// Checkout page. Leave empty to show 'Donations will open here soon' instead.
+const DONATE_ENDPOINT = 'https://donate.yoso.one/checkout';
+const DONATE_MIN = 100, DONATE_SUGGEST = [500, 1000, 3000];
+
+// Contact page. Wording is a draft for Yoso; Japanese and French are drafts to check.
+// The form posts to the Yoso forms Worker (forms.yoso.one/contact), the same service as the
+// mailing list, which emails Yoso; his address is never on the site. Cloudflare Turnstile
+// (widget 'Yoso forms', public key below) keeps bots out.
+const CONTACT_ENDPOINT = 'https://forms.yoso.one/contact';
+const TURNSTILE_KEY = '0x4AAAAAAFeWKK51BEJbKJSu';
+const CONTACT_UI = {
+  en: { link:"Contact", h:"Contact", p:"A word, a question, a thought after reading. Messages come to me directly, and I read each one.",
+        name:"Your name", email:"Your email", message:"Message", send:"Send", join:"Send me new River texts by email",
+        note:"Your email is used only to reply. Nothing is stored on this site.",
+        thanks:"Thank you. Your message is on its way.", error:"The message didn’t go through. Please try again a little later.",
+        missing:"Please write your name and a message.", email_bad:"Please enter a valid email address.",
+        spam:"The page couldn’t confirm you’re not a robot. Please wait a moment and press Send again.", sending:"Sending…" },
+  ja: { link:"お問い合わせ", h:"お問い合わせ", p:"ひとこと、質問、読んで感じたこと。メッセージは私に直接届き、ひとつひとつ読んでいます。",
+        name:"お名前", email:"メールアドレス", message:"メッセージ", send:"送信", join:"River の新しい言葉をメールで受け取る",
+        note:"メールアドレスは返信のためだけに使います。このサイトには何も保存されません。",
+        thanks:"ありがとうございます。メッセージを送信しました。", error:"送信できませんでした。少し時間をおいて、もう一度お試しください。",
+        missing:"お名前とメッセージを入力してください。", email_bad:"正しいメールアドレスを入力してください。",
+        spam:"確認が完了しませんでした。少し待ってから、もう一度「送信」を押してください。", sending:"送信中…" },
+  fr: { link:"Contact", h:"Contact", p:"Un mot, une question, une pensée après la lecture. Les messages me parviennent directement, et je les lis tous.",
+        name:"Votre nom", email:"Votre e-mail", message:"Message", send:"Envoyer", join:"M’envoyer les nouveaux textes de River par e-mail",
+        note:"Votre e-mail sert uniquement à vous répondre. Rien n’est conservé sur ce site.",
+        thanks:"Merci. Votre message est en route.", error:"Le message n’a pas pu être envoyé. Veuillez réessayer un peu plus tard.",
+        missing:"Veuillez écrire votre nom et un message.", email_bad:"Veuillez saisir une adresse e-mail valide.",
+        spam:"La page n’a pas pu confirmer que vous n’êtes pas un robot. Patientez un instant et appuyez de nouveau sur Envoyer.", sending:"Envoi…" }
+};
+// Load Cloudflare's Turnstile once (list-choice.js may already have loaded it).
+function withTurnstile(cb){
+  if (window.turnstile) { cb(window.turnstile); return; }
+  const src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+  if (!document.querySelector('script[src^="' + src + '"]')) {
+    const s = document.createElement('script'); s.src = src + '?render=explicit'; s.async = true; document.head.appendChild(s);
+  }
+  let n = 0; const t = setInterval(() => { if (window.turnstile || ++n > 100) { clearInterval(t); if (window.turnstile) cb(window.turnstile); } }, 200);
+}
+function contactPage(){
+  const u = CONTACT_UI[lang];
+  document.title = u.h + ' · River 川';
+  view.innerHTML =
+    '<section class="contact" aria-labelledby="contact-h"><h1 id="contact-h">' + esc(u.h) + '</h1><p class="lead">' + esc(u.p) + '</p>' +
+    '<form id="c-form" action="' + CONTACT_ENDPOINT + '" method="post" novalidate>' +
+      '<label for="c-name">' + esc(u.name) + '</label><input id="c-name" name="name" autocomplete="name" required maxlength="120">' +
+      '<label for="c-email">' + esc(u.email) + '</label><input id="c-email" name="email" type="email" autocomplete="email" required maxlength="254">' +
+      '<label for="c-msg">' + esc(u.message) + '</label><textarea id="c-msg" name="message" rows="7" required maxlength="5000"></textarea>' +
+      '<label class="c-join"><input type="checkbox" name="subscribe" value="river"> ' + esc(u.join) + '</label>' +
+      '<div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>' +
+      '<input type="hidden" name="topic" value="general">' +
+      '<div class="c-ts" id="c-ts"></div>' +
+      '<div class="c-row"><button type="submit" class="btn primary" id="c-send">' + esc(u.send) + '</button></div>' +
+      '<p class="c-msg" id="c-msg-out" role="status" aria-live="polite"></p>' +
+      '<p class="note">' + esc(u.note) + '</p></form></section>';
+  const f = document.getElementById('c-form'), out = document.getElementById('c-msg-out'), btn = document.getElementById('c-send'), ts = document.getElementById('c-ts');
+  let tsId = null;
+  withTurnstile(t => { if (!document.body.contains(ts)) return; try { tsId = t.render(ts, { sitekey: TURNSTILE_KEY, appearance: 'interaction-only', language: lang }); } catch (e) {} });
+  const say = (k, bad) => { out.textContent = u[k] || u.error; out.classList.toggle('bad', !!bad); };
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(f);
+    if (!String(d.get('name')).trim() || !String(d.get('message')).trim()) { say('missing', true); return; }
+    if (!f.querySelector('#c-email').checkValidity() || !String(d.get('email')).trim()) { say('email_bad', true); return; }
+    let token = '';
+    try { if (window.turnstile && tsId !== null) token = window.turnstile.getResponse(tsId) || ''; } catch (e2) {}
+    d.append('cf-turnstile-response', token);
+    btn.disabled = true; btn.textContent = u.sending; out.textContent = '';
+    fetch(CONTACT_ENDPOINT, { method: 'POST', body: d })
+      .then(r => r.json().catch(() => ({ ok: false })))
+      .then(j => {
+        if (j.ok) { f.reset(); say('thanks'); }
+        else say(j.error === 'missing' ? 'missing' : j.error === 'email' ? 'email_bad' : j.error === 'spam' ? 'spam' : 'error', true);
+      })
+      .catch(() => say('error', true))
+      .finally(() => { btn.disabled = false; btn.textContent = u.send; try { if (window.turnstile && tsId !== null) window.turnstile.reset(tsId); } catch (e3) {} });
+  });
+}
+
+// Book wording. Japanese and French are drafts for Yoso to check.
+const BOOK_UI = {
+  en: { k:"New", h:"Awakening Mind", alt:"Cover of River 川, Awakening Mind, by Yoso",
+        p:"A collection of short texts gathered as a small volume, updated as the reflection evolves. Dedicated to my love of life. Read below or download for your phone or e-reader.",
+        n:"texts", pages:"pages", read:"min read", get:"Download the book", getNote:"Free · PDF and EPUB", locale:"en-GB", only:"",
+        title:"Download River", intro:"River is free. Before you download, you can support the writing or join the mailing list. Both are optional.",
+        s1:"Support River", opt:"optional",
+        s1p:"If the texts mean something to you, you can give what you like through Stripe. Any amount helps, and nothing at all is fine too.",
+        donate:"Donate", amount:"Amount in yen", other:"or type any amount", donateNote:"Opens Stripe’s secure checkout in a new tab. Minimum ¥100.", donateSoon:"Donations will open here soon.",
+        dMin:"Enter an amount of ¥100 or more, or leave it empty to skip.", dThanks:"Thank you for supporting River. Your book is below.", dError:"The donation didn’t go through and nothing was charged. Please try again.",
+        s2:"New texts by email", tick:"Send me new River texts by email", email:"Email address",
+        s2note:"Sent through Buttondown. You’ll get an email to confirm; unsubscribe any time.",
+        s3:"Download", pdf:"PDF", pdfNote:"A5, to read or print", epub:"EPUB", epubNote:"for phones and e-readers",
+        need:"Enter your email address, or untick the box.", lDonate:"Donate · optional", optDonate:"Donate", getSmall:"Download the book", getFmt:"PDF · EPUB", otherShort:"Other", lList:"Newsletter · optional", lDl:"Download", tickShort:"Email me new texts", pdfShort:"PDF", epubShort:"EPUB", done:"Thank you. Your download has started.",
+        doneList:"Check your inbox to confirm the mailing list.", back:"← Read online" },
+  ja: { k:"新刊", h:"目覚める心", alt:"『River 川　目覚める心』Yoso の表紙",
+        p:"短い言葉を一冊の小さな本にまとめました。思いの深まりとともに、更新されていきます。生きることへの愛に捧げて。下で読むことも、スマートフォンや電子書籍リーダー用にダウンロードすることもできます。",
+        n:"篇", pages:"頁", read:"分で読めます", get:"本をダウンロード", getNote:"無料・PDF と EPUB", locale:"ja-JP", only:"",
+        title:"River をダウンロード", intro:"River は無料です。ダウンロードの前に、執筆を支援したり、メーリングリストに登録したりできます。どちらも任意です。",
+        s1:"River を支援する", opt:"任意",
+        s1p:"言葉が心に届いたなら、Stripe を通じてお好きな金額をお寄せいただけます。どんな金額でも励みになります。もちろん、なしでも構いません。",
+        donate:"寄付する", amount:"金額（円）", other:"または金額を自由に入力", donateNote:"Stripe の安全な決済画面が新しいタブで開きます。最低 ¥100。", donateSoon:"寄付はまもなくここから受け付けます。",
+        dMin:"¥100 以上の金額を入力してください。寄付しない場合は空欄のままで構いません。", dThanks:"River へのご支援をありがとうございます。本は下からダウンロードできます。", dError:"寄付が完了しませんでした。請求は発生していません。もう一度お試しください。",
+        s2:"新しい言葉をメールで", tick:"River の新しい言葉をメールで受け取る", email:"メールアドレス",
+        s2note:"配信は Buttondown を通じて行います。確認メールが届きます。いつでも解除できます。",
+        s3:"ダウンロード", pdf:"PDF", pdfNote:"A5・閲覧／印刷用", epub:"EPUB", epubNote:"スマートフォン・電子書籍用",
+        need:"メールアドレスを入力するか、チェックを外してください。", lDonate:"寄付・任意", optDonate:"寄付する", getSmall:"本をダウンロード", getFmt:"PDF・EPUB", otherShort:"その他", lList:"ニュースレター・任意", lDl:"ダウンロード", tickShort:"新しい言葉をメールで受け取る", pdfShort:"PDF", epubShort:"EPUB", done:"ありがとうございます。ダウンロードが始まりました。",
+        doneList:"メーリングリストの確認メールをご確認ください。", back:"← オンラインで読む" },
+  fr: { k:"Nouveau", h:"L’Éveil de l’esprit", alt:"Couverture de River 川, L’Éveil de l’esprit, de Yoso",
+        p:"Un recueil de textes courts réunis en un petit volume, mis à jour à mesure que la réflexion évolue. Dédié à mon amour de la vie. À lire ci-dessous ou à télécharger pour votre téléphone ou votre liseuse.",
+        n:"textes", pages:"pages", read:"min de lecture", get:"Télécharger le livre", getNote:"Gratuit · PDF et EPUB", locale:"fr-FR", only:"",
+        title:"Télécharger River", intro:"River est gratuit. Avant de le télécharger, vous pouvez soutenir l’écriture ou vous inscrire à la liste de diffusion. Les deux sont facultatifs.",
+        s1:"Soutenir River", opt:"facultatif",
+        s1p:"Si ces textes comptent pour vous, vous pouvez donner ce que vous voulez via Stripe. Tout montant aide, et rien du tout convient aussi.",
+        donate:"Faire un don", amount:"Montant en yens", other:"ou saisissez un montant libre", donateNote:"Ouvre le paiement sécurisé Stripe dans un nouvel onglet. Minimum 100 ¥.", donateSoon:"Les dons seront bientôt possibles ici.",
+        dMin:"Saisissez un montant d’au moins 100 ¥, ou laissez vide pour passer.", dThanks:"Merci de soutenir River. Votre livre est ci-dessous.", dError:"Le don n’a pas abouti et rien n’a été prélevé. Veuillez réessayer.",
+        s2:"Les nouveaux textes par e-mail", tick:"M’envoyer les nouveaux textes de River par e-mail", email:"Adresse e-mail",
+        s2note:"Envoi par Buttondown. Un e-mail de confirmation vous sera envoyé ; désabonnement à tout moment.",
+        s3:"Télécharger", pdf:"PDF", pdfNote:"A5, à lire ou imprimer", epub:"EPUB", epubNote:"pour téléphones et liseuses",
+        need:"Saisissez votre adresse e-mail, ou décochez la case.", lDonate:"Don · facultatif", optDonate:"Faire un don", getSmall:"Télécharger le livre", getFmt:"PDF · EPUB", otherShort:"Autre", lList:"Lettre · facultatif", lDl:"Télécharger", tickShort:"Recevoir les nouveaux textes par e-mail", pdfShort:"PDF", epubShort:"EPUB", done:"Merci. Le téléchargement a commencé.",
+        doneList:"Vérifiez votre boîte mail pour confirmer l’inscription.", back:"← Lire en ligne" }
+};
+// The edition in the reader's language, falling back to English.
+function bookFor(){
+  const b = window.RIVER_BOOK;
+  if (!b) return null;
+  const e = b.editions && (b.editions[lang] || b.editions.en);
+  return e ? Object.assign({}, b, e) : b;
+}
+function bookWhen(b, u){
+  try { return new Intl.DateTimeFormat(u.locale, {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'}).format(new Date(b.date + 'T00:00:00Z')); }
+  catch(e) { return b.date; }
+}
+function bookCover(b, u, cls){
+  return b.cover ? '<img class="' + cls + '" src="' + b.cover + '" alt="' + esc(u.alt) + '" width="640" height="1024">' : '';
+}
+// Home page promo: cover and one button, leading to the download page (#book).
+function bookHTML(){
+  const b = bookFor(), u = BOOK_UI[lang];
+  if (!b) return '';
+  return '<section class="book" aria-labelledby="book-h">' +
+    (b.cover ? '<a class="cover" href="#book">' + bookCover(b, u, '') + '</a>' : '') +
+    '<div class="copy"><p class="kicker">' + esc(u.k) + '</p>' +
+    '<h2 id="book-h">' + esc(u.h) + '</h2><p>' + esc(u.p) + (u.only ? (lang === 'ja' ? '' : ' ') + esc(u.only) : '') + '</p>' +
+    '<p class="meta">' + b.texts + ' ' + esc(u.n) + (b.pages ? ' · ' + b.pages + ' ' + esc(u.pages) : '') + ' · Beta ' + esc(b.version) + ' · ' + esc(bookWhen(b, u)) + (b.minutes ? ' · ' + b.minutes + ' ' + esc(u.read) : '') + '</p>' +
+    '<div class="get"><a class="primary" href="#book">' + esc(u.get) + '<small>' + esc(u.getNote) + '</small></a></div>' +
+    '</div></section>';
+}
+// After Stripe, the Worker sends readers back with ?donation=thanks|error|invalid.
+let donationMsg = '';
+try {
+  const q = new URLSearchParams(location.search).get('donation');
+  if (q) { donationMsg = q === 'thanks' ? 'thanks' : 'error'; history.replaceState(null, '', location.pathname + location.hash); }
+} catch(e) {}
+function yen(n){ return '¥' + Number(n).toLocaleString('en'); }
+// Download page: (1) optional donation, (2) optional newsletter, (3) download.
+function bookPage(){
+  const b = bookFor(), u = BOOK_UI[lang];
+  if (!b) { location.hash = 'home'; return; }
+  document.title = u.title + ' · River 川';
+  const size = kb => kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB';
+  const name = h => h.split('/').pop();
+  view.innerHTML =
+    '<section class="bp" aria-labelledby="bp-h">' +
+    (b.cover ? '<span class="bp-cover">' + bookCover(b, u, '') + '</span>' : '') +
+    '<h1 id="bp-h">River<span class="kanji" lang="ja" style="margin-left:.2em;color:var(--muted)">川</span></h1>' +
+    '<p class="meta">' + b.texts + ' ' + esc(u.n) + ' · Beta ' + esc(b.version) + '</p>' +
+    (donationMsg ? '<p class="flash' + (donationMsg === 'thanks' ? '' : ' bad') + '" role="status">' + esc(donationMsg === 'thanks' ? u.dThanks : u.dError) + '</p>' : '') +
+    '<div class="grp"><span class="lbl">' + esc(u.lDl) + '</span><div class="row get">' +
+      '<a class="btn primary" data-dl href="' + b.pdf.href + '" download="' + name(b.pdf.href) + '" type="application/pdf" title="' + size(b.pdf.kb) + '">' + u.pdfShort + '</a>' +
+      '<a class="btn" data-dl href="' + b.epub.href + '" download="' + name(b.epub.href) + '" type="application/epub+zip" title="' + size(b.epub.kb) + '">' + u.epubShort + '</a>' +
+      '</div>' + (u.only ? '<p class="note">' + esc(u.only) + '</p>' : '') + '<p class="done" id="bp-done" role="status"></p></div>' +
+    '<div class="opts">' +
+      (DONATE_ENDPOINT ? '<button type="button" class="opt" id="bp-dtoggle" aria-expanded="false" aria-controls="bp-donate">' + esc(u.optDonate) + '<span class="chev" aria-hidden="true"></span></button>' : '') +
+      '<label class="opt"><input type="checkbox" id="bp-tick">' + esc(u.tickShort) + '</label>' +
+    '</div>' +
+    (DONATE_ENDPOINT
+      ? '<form id="bp-donate" class="panel" action="' + DONATE_ENDPOINT + '" method="post" target="_blank" novalidate hidden>' +
+        '<div class="row">' +
+        DONATE_SUGGEST.map(n => '<button type="button" class="chip" data-yen="' + n + '">' + yen(n) + '</button>').join('') +
+        '</div><div class="row r2"><label class="amt"><span aria-hidden="true">¥</span><input id="bp-amount" name="amount" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="' + esc(u.otherShort) + '" aria-label="' + esc(u.amount) + '"></label>' +
+        '<button type="submit" class="btn" id="bp-donate-btn">' + esc(u.donate) + '</button></div>' +
+        '<input type="hidden" name="lang" value="' + lang + '">' +
+        '<p class="note">' + esc(u.donateNote) + '</p><p class="err" id="bp-derr" role="alert"></p></form>'
+      : '') +
+    '<form id="bp-list" class="panel" action="https://buttondown.com/api/emails/embed-subscribe/yoso" method="post" target="_blank" novalidate>' +
+      '<div class="em" id="bp-email-wrap" hidden><input id="bp-email" name="email" type="email" autocomplete="email" placeholder="' + esc(u.email) + '" aria-label="' + esc(u.email) + '">' +
+      '<p class="note">' + esc(u.s2note) + '</p></div>' +
+      '<input type="hidden" name="tag" value="river"><input type="hidden" name="embed" value="1">' +
+      '<p class="err" id="bp-err" role="alert"></p></form>' +
+    '<p class="back"><a href="#home">' + esc(u.back) + '</a></p></section>';
+
+  const tick = document.getElementById('bp-tick'), wrap = document.getElementById('bp-email-wrap'),
+        email = document.getElementById('bp-email'), err = document.getElementById('bp-err'),
+        form = document.getElementById('bp-list'), done = document.getElementById('bp-done');
+  let subscribed = false;
+  const dForm = document.getElementById('bp-donate');
+  if (dForm) {
+    const dt = document.getElementById('bp-dtoggle');
+    dt.addEventListener('click', () => {
+      const open = dt.getAttribute('aria-expanded') !== 'true';
+      dt.setAttribute('aria-expanded', String(open)); dForm.hidden = !open;
+      if (open) { const c = dForm.querySelector('.chip'); if (c) c.focus(); }
+    });
+    const amt = document.getElementById('bp-amount'), dBtn = document.getElementById('bp-donate-btn'), dErr = document.getElementById('bp-derr');
+    const chips = dForm.querySelectorAll('.chip');
+    const sync = () => {
+      const n = parseInt(amt.value.replace(/[^\d]/g, ''), 10);
+      dBtn.textContent = n ? u.donate + ' ' + yen(n) : u.donate;
+      chips.forEach(c => c.setAttribute('aria-pressed', String(Number(c.dataset.yen) === n)));
+      dErr.textContent = '';
+    };
+    chips.forEach(c => c.addEventListener('click', () => { amt.value = Number(c.dataset.yen).toLocaleString('en'); sync(); }));
+    amt.addEventListener('input', sync);
+    sync();
+    dForm.addEventListener('submit', e => {
+      const n = parseInt(amt.value.replace(/[^\d]/g, ''), 10);
+      if (!n || n < DONATE_MIN) { e.preventDefault(); dErr.textContent = u.dMin; amt.focus(); return; }
+      amt.value = String(n);              // send plain digits
+      setTimeout(() => { amt.value = n.toLocaleString('en'); }, 0);
+    });
+  }
+  tick.addEventListener('change', () => { wrap.hidden = !tick.checked; err.textContent = ''; if (tick.checked) email.focus(); });
+  form.addEventListener('submit', e => e.preventDefault()); // Enter in the email field does not send on its own
+  view.querySelectorAll('[data-dl]').forEach(a => a.addEventListener('click', e => {
+    err.textContent = '';
+    if (tick.checked && !subscribed) {
+      const v = email.value.trim();
+      if (!v || !email.checkValidity()) { e.preventDefault(); err.textContent = u.need; email.focus(); return; }
+      form.submit(); // opens Buttondown's confirmation in a new tab
+      subscribed = true;
+    }
+    done.textContent = u.done + (subscribed ? ' ' + u.doneList : '');
+    goat({ path: 'download/' + a.getAttribute('download'), title: 'Download ' + a.getAttribute('download'), event: true });
+  }));
+}
+
+let lang = 'en';
+try { const s = localStorage.getItem('river-lang'); lang = (s === 'en' || s === 'ja' || s === 'fr') ? s : browserLang(); } catch(e) { lang = browserLang(); }
+// Pages made by build_pages.py (/ja/…, /fr/…) carry their own language, so search engines see it.
+{ const pl = document.documentElement.dataset.pageLang; if (pl === 'en' || pl === 'ja' || pl === 'fr') lang = pl; }
+// A link such as river.yoso.one/?lang=fr (used in the books) opens the site in that language and remembers it.
+{ const q = new URLSearchParams(location.search).get('lang');
+  if (q === 'en' || q === 'ja' || q === 'fr') { lang = q; try { localStorage.setItem('river-lang', q); } catch(e) {}
+    const u = new URL(location.href); u.searchParams.delete('lang'); history.replaceState(null, '', u.pathname + u.search + u.hash); } }
+
+const view = document.getElementById('view');
+// The page a file made by build_pages.py stands for (t18, about…); an address after # still wins.
+const ROUTE = document.documentElement.dataset.route || '';
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// A text without a translation yet shows in English.
+const title = x => lang === 'ja' ? (x.tj || x.t) : lang === 'fr' ? (FR[x.n] ? FR[x.n][0] : x.t) : x.t;
+const verse = x => lang === 'ja' ? (x.vj || x.v) : lang === 'fr' ? (FR[x.n] ? FR[x.n][1] : x.v) : x.v;
+
+// Longest line in width units (a CJK character counts as two), so long lines get a smaller size and stay whole on wide screens
+function sizeClass(v){
+  const w = Math.max(...v.split('\n').map(l => [...l].reduce((a, c) => a + (/[\u3000-\u9fff\uff00-\uffef]/.test(c) ? 2 : 1), 0)));
+  return w > 80 ? ' longer' : w > 55 ? ' long' : '';
+}
+
+function verseHTML(v){
+  return v.split(/\n\s*\n/).map(st =>
+    '<span class="stanza" style="display:block">' +
+    st.split('\n').map(l => '<span class="line">' + esc(l) + '</span>').join('') +
+    '</span>').join('');
+}
+
+function chrome(){
+  const u = UI[lang];
+  document.documentElement.lang = lang;
+  document.getElementById('about-link').textContent = u.about;
+  // Footer: keep 'Yoso' as the link back to the hub in every language.
+  (function(){
+    var el = document.getElementById('foot-l'), i = u.footL.indexOf('Yoso');
+    el.textContent = '';
+    if (i < 0) { el.textContent = u.footL; return; }
+    var a = document.createElement('a');
+    a.className = 'hub-link'; a.href = 'https://hub.yoso.one'; a.textContent = 'Yoso';
+    el.append(u.footL.slice(0, i), a, u.footL.slice(i + 4));
+  })();
+  var fr = document.getElementById('foot-r'); if (fr) fr.textContent = u.footR;
+  document.getElementById('foot-donate').textContent = {en:'Donate', ja:'寄付', fr:'Faire un don'}[lang];
+  document.getElementById('foot-donate').href = 'https://donate.yoso.one/?for=river&lang=' + lang;
+  document.getElementById('foot-contact').textContent = CONTACT_UI[lang].link;
+  // The Japanese and French texts are machine translations of Yoso's English.
+  { const mt = document.getElementById('mt-note'), t = {ja:'日本語の文章は機械翻訳です。', fr:'Les textes en français sont traduits automatiquement.'}[lang];
+    mt.hidden = !t; mt.textContent = t || ''; }
+  const L = LIST[lang];
+  document.getElementById('list-h').textContent = L.h;
+  document.getElementById('list-p').textContent = L.p;
+  document.getElementById('list-label').textContent = L.label;
+  document.getElementById('list-btn').textContent = L.btn;
+  document.getElementById('list-note').textContent = L.note;
+  document.getElementById('list-rss').textContent = L.rss;
+  const C = CHOICE[lang], fs = document.querySelector('[data-list-choice]');
+  if (fs) {
+    fs.querySelector('legend').textContent = C.legend;
+    fs.dataset.continue = C.cont; fs.dataset.subscribe = L.btn; fs.dataset.as = C.as;
+    fs.dataset.change = C.change; fs.dataset.none = C.none;
+    fs.querySelectorAll('input[name="tag"]').forEach(b => { b.closest('label').querySelector('.lc-desc').textContent = C.d[b.value]; });
+    if (window.yosoListChoice) window.yosoListChoice.refresh();
+  }
+  document.getElementById('btn-en').setAttribute('aria-pressed', lang === 'en');
+  document.getElementById('btn-ja').setAttribute('aria-pressed', lang === 'ja');
+  document.getElementById('btn-fr').setAttribute('aria-pressed', lang === 'fr');
+}
+
+function home(){
+  document.title = 'River 川';
+  view.innerHTML =
+    '<h1 class="vh">River 川</h1>' + bookHTML() +
+    '<h2 class="read-h" id="read-h">' + esc({en:'Read now', ja:'今すぐ読む', fr:'Lire maintenant'}[lang]) + '</h2>' +
+    '<ol class="index" aria-labelledby="read-h">' + TEXTS.map(x =>
+      '<li><a href="#t' + x.n + '"><span class="t">' + esc(title(x)) + '</span></a></li>'
+    ).join('') + '</ol>';
+}
+
+const ABOUT_IMG = 'data:image/jpeg;base64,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';
+
+function about(){
+  const u = UI[lang];
+  document.title = u.aboutTitle + ' · River 川';
+  view.innerHTML =
+    '<section class="about"><figure><img src="' + ABOUT_IMG + '" alt="' + esc(u.aboutAlt) + '"><figcaption>' + esc(u.place) + '<br>' + esc(u.credit) + '</figcaption></figure>' +
+    '<div class="copy"><h1>' + esc(u.aboutTitle) + '</h1>' + u.aboutText.split(/\n\s*\n/).map(t => '<p>' + esc(t) + '</p>').join('') +
+    '<p class="sign" style="margin-top:36px">' + sig('') + '<span class="sig-name">Yoso<br>' + esc({en:'Miyazaki, Japan', ja:'宮崎', fr:'Miyazaki, Japon'}[lang]) + '</span></p>' +
+    '<p class="about-next">' +
+      '<a class="btn primary" href="#home" data-to-list>' + esc({en:'Read the texts', ja:'言葉を読む', fr:'Lire les textes'}[lang]) + '</a>' +
+      (window.RIVER_BOOK ? '<a class="btn" href="#book">' + esc(BOOK_UI[lang].get) + '</a>' : '') +
+      '<a class="btn" href="#contact">' + esc(CONTACT_UI[lang].link) + '</a>' +
+    '</p></div></section>';
+}
+
+// Yoso's signature: the red 川 seal with its ink stroke, with a light stroke
+// for the dark theme. The alt text is the old written signature.
+// Pass '' as alt where the name is also written out in type.
+const sig = (alt = UI[lang].sign) => '<img class="sig-light" src="images/signature.png" alt="' + esc(alt) + '" width="38" height="204">' +
+  '<img class="sig-dark" src="images/signature-dark.png" alt="" width="38" height="204">';
+
+function piece(i){
+  const L = TEXTS.length, x = TEXTS[i], prev = TEXTS[(i - 1 + L) % L], next = TEXTS[(i + 1) % L];
+  document.title = title(x) + ' · River 川';
+  view.innerHTML =
+    '<article class="piece" aria-label="' + esc(title(x)) + '"><h1 class="vh">' + esc(title(x)) + '</h1><div class="piece-inner">' +
+    '<p class="verse' + sizeClass(verse(x)) + '">' + verseHTML(verse(x)) + '</p>' +
+    '<p class="piece-sign">Yoso</p></div></article>' +
+    '<nav class="pager" aria-label="More texts">' +
+    '<p class="hint">' + UI[lang].hint + '</p>' +
+    '<a class="prev" href="#t' + prev.n + '">← ' + esc(title(prev)) + '</a>' +
+    '<a class="mid" href="#home" data-from="' + x.n + '">↑ ' + UI[lang].all + '</a>' +
+    '<a class="next" href="#t' + next.n + '">' + esc(title(next)) + ' →</a>' +
+    '</nav>' +
+    '<p class="getbook">' + (window.RIVER_BOOK ? '<a href="#book">' + esc(BOOK_UI[lang].getSmall) + '<span>' + esc(BOOK_UI[lang].getFmt) + '</span></a>' : '') +
+    '<a class="give" href="https://donate.yoso.one/?for=river&lang=' + lang + '">' + esc({en:'Donate', ja:'寄付', fr:'Faire un don'}[lang]) + '</a></p>';
+}
+
+let nav = null; // hashes of the current text's neighbours, for swiping
+
+// Phone: swipe left for the next text, right for the previous one
+let sx = 0, sy = 0, st = 0;
+window.addEventListener('touchstart', e => {
+  const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; st = Date.now();
+}, {passive:true});
+window.addEventListener('touchend', e => {
+  if (!nav) return;
+  const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+  if (Date.now() - st > 800 || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+  location.hash = dx < 0 ? nav.next : nav.prev;
+}, {passive:true});
+
+// Tap: right half of the text for the next one, left half for the previous one
+view.addEventListener('click', e => {
+  if (!nav || !e.target.closest('.piece') || e.target.closest('a')) return;
+  const sel = window.getSelection && String(window.getSelection());
+  if (sel) return;
+  location.hash = e.clientX > window.innerWidth / 2 ? nav.next : nav.prev;
+});
+
+function render(){
+  chrome();
+  const h = location.hash.replace('#','') || ROUTE;
+  const m = /^t(\d+)$/.exec(h);
+  const i = m ? TEXTS.findIndex(x => x.n === Number(m[1])) : -1;
+  document.getElementById('about-link').toggleAttribute('aria-current', h === 'about');
+  if (h === 'about') document.getElementById('about-link').setAttribute('aria-current','page');
+  { const ls = document.querySelector('section.list'); if (ls) ls.hidden = (h === 'book'); } // the download page offers the list in step 2
+  if (h === 'about') { nav = null; about(); }
+  else if (h === 'contact') { nav = null; contactPage(); }
+  else if (h === 'book') { nav = null; bookPage(); }
+  else if (i >= 0) {
+    const L = TEXTS.length;
+    nav = { prev: 't' + TEXTS[(i - 1 + L) % L].n, next: 't' + TEXTS[(i + 1) % L].n };
+    piece(i);
+  } else { nav = null; home(); }
+}
+
+let lastRead = null;  // the text shown before returning to the list
+let backTo = null;
+let toList = false;  // land on the 'Read now' list rather than the top   // text number to land on in the list after 'All texts'
+let firstRoute = true;
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[data-from]');
+  if (a) backTo = Number(a.dataset.from);
+  if (e.target.closest && e.target.closest('a[data-to-list]')) toList = true;
+});
+function route(){
+  const prevRead = lastRead;
+  render();
+  const h = location.hash.replace('#','') || ROUTE;
+  const onHome = (h === '' || h === 'home');
+  const mt = /^t(\d+)$/.exec(h); lastRead = mt ? Number(mt[1]) : null;
+  if (onHome && prevRead !== null) {
+    const r = view.querySelector('.index a[href="#t' + prevRead + '"]');
+    if (r) r.classList.add('just-read');
+  }
+  const link = (backTo !== null && (h === '' || h === 'home')) ? view.querySelector('.index a[href="#t' + backTo + '"]') : null;
+  backTo = null;
+  const listHead = (toList && onHome) ? document.getElementById('read-h') : null;
+  toList = false;
+  if (listHead) {
+    listHead.scrollIntoView({block:'start'});
+    listHead.setAttribute('tabindex','-1'); listHead.focus({preventScroll:true});
+    listHead.classList.add('arrive');
+  } else if (link) {
+    link.scrollIntoView({block:'center'});
+    link.focus({preventScroll:true});
+  } else {
+    window.scrollTo(0,0);
+    // Move focus to the new page so keyboard and screen-reader users start there.
+    if (!firstRoute) {
+      const t = view.querySelector('article.piece, h1');
+      if (t) { t.setAttribute('tabindex','-1'); t.focus({preventScroll:true}); }
+    }
+  }
+  firstRoute = false;
+}
+
+// Desktop: left and right arrow keys move between texts; up goes back to the list
+document.addEventListener('keydown', e => {
+  if (!nav || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+  if (e.key === 'ArrowUp' && lastRead !== null) { e.preventDefault(); backTo = lastRead; location.hash = 'home'; }
+  else if (e.key === 'ArrowRight') { e.preventDefault(); location.hash = nav.next; }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); location.hash = nav.prev; }
+});
+
+function setLang(l){
+  lang = l;
+  try { localStorage.setItem('river-lang', l); } catch(e) {}
+  render();
+  if (window.goatView) window.goatView();
+}
+document.getElementById('btn-en').addEventListener('click', () => setLang('en'));
+document.getElementById('btn-ja').addEventListener('click', () => setLang('ja'));
+document.getElementById('btn-fr').addEventListener('click', () => setLang('fr'));
+
+window.addEventListener('hashchange', route);
+route();
+</script>
+
+<script src="assets/list-choice.js" defer></script>
+<script>
+// GoatCounter (goatcounter.com): visits, texts read and book downloads, with no
+// cookies and no personal data. GOAT is the account's code (GOAT.goatcounter.com);
+// while it is empty nothing is loaded or counted.
+const GOAT = 'yoso';
+const GOAT_SITE = 'river'; // label in front of every path, as one dashboard serves all of Yoso's sites
+function goat(o){ try { if (o && o.path) o.path = GOAT_SITE + '/' + o.path.replace(/^\//, ''); if (GOAT && window.goatcounter && window.goatcounter.count) window.goatcounter.count(o); } catch(e) {} }
+if (GOAT) {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = 'https://' + GOAT + '.goatcounter.com/count';
+  s.dataset.goatcounterSettings = '{"no_onload": true}';
+  // River is one page: each text or page (#t5, #about…) is counted as its own path,
+  // with the language it was read in: river/fr/#book. A language switch counts again.
+  window.goatView = () => goat({ path: lang + '/' + (location.hash || '#' + (ROUTE || 'home')), title: document.title });
+  s.onload = window.goatView;
+  window.addEventListener('hashchange', window.goatView);
+  document.head.appendChild(s);
+}
+</script>
+<!-- Cloudflare Web Analytics: visit counts without cookies or personal data -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d8ad08c2a6944110a33bb653ed9d5e10"}'></script>
+</body>
+</html>

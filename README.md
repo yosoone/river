@@ -6,15 +6,34 @@ Short texts by Yoso, Miyazaki. The site is a single `index.html`, published with
 
 ## RSS feed
 
-The feed is `feed.xml` (<https://river.yoso.one/feed.xml>), one item per text. After adding or editing texts in the `TEXTS` list in `index.html`, run this in the river folder, then commit `feed.xml` with the change:
+The feed is `feed.xml` (<https://river.yoso.one/feed.xml>), one item per text. After adding or editing texts in the `TEXTS` list in `index.html`, run this in the river folder, then commit `feed.xml` and the pages with the change:
 
 ```
 python3 build_feed.py
 ```
 
-Each text keeps the date it first appeared in the feed, so readers only see new texts.
+Each text keeps the date it first appeared in the feed, so readers only see new texts. Each item links to the text's own page (`/t/18/`), and the script then runs `build_pages.py` (see below).
 
 © Yoso
+
+## Search engines (one page per text)
+
+River reads as one page, with each text at an address like `river.yoso.one/#t18`. Search engines ignore everything after `#`, so `build_pages.py` also gives every text, in every language, a real address that search engines can find and that is better for sharing:
+
+- `/t/18/` English, `/ja/t/18/` Japanese, `/fr/t/18/` French
+- `/about/`, `/ja/about/`, `/fr/about/`, and the homes `/ja/` and `/fr/`
+
+Each is a copy of `index.html` that opens straight at that text, with the text written into the page, its own title and description, a link preview for social media (the About photograph) and the links between the three languages. It also writes `sitemap.xml` (named in `robots.txt`) and a plain list of the texts into `index.html`, between the `<!-- seo -->` and `<!-- prerender -->` marks.
+
+`build_feed.py` runs it for you. After any other change to `index.html` (wording, About, styles), run:
+
+```
+python3 build_pages.py
+```
+
+The folders `t/`, `ja/`, `fr/` and `about/` are made by the script: never edit them by hand, and never write inside the marks in `index.html`. `check.py` leaves those folders alone (`IGNORE`), because their links are read from the site's root.
+
+To tell Google about the site once: in Google Search Console, add `river.yoso.one` and submit `https://river.yoso.one/sitemap.xml`. Bing Webmaster Tools can import it from Google.
 
 ## Seasonal texts
 

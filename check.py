@@ -30,7 +30,7 @@ from urllib.parse import unquote, urlparse
 # ---- settings for this site ----
 SITE_TAG = "river"     # Buttondown tag this site's sign-up form must carry
 IS_HUB = False            # the hub itself needs no link back to the hub
-IGNORE = ()              # folders of old pages the check leaves alone, e.g. ("archive",)
+IGNORE = ("t", "ja", "fr", "about")  # pages made by build_pages.py from index.html (they use <base href="/">)
 # ---------------------------------
 
 ROOT = Path(__file__).resolve().parent

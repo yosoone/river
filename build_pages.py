@@ -19,7 +19,8 @@ works exactly like the home page. It also:
 
   - writes the same kind of head and a plain list of the texts into index.html,
     between the <!-- seo --> and <!-- prerender --> marks (never edit inside them);
-  - writes sitemap.xml, the list of every address for search engines.
+  - writes sitemap.xml, the list of every address for search engines;
+  - writes 404.html, which sends readers of a missing address (a deleted text) to the home page.
 
 The folders t/, ja/, fr/ and about/ are made by this script: never edit them by hand.
 A text with no Japanese or French translation yet gets no page in that language.
@@ -237,6 +238,17 @@ def build():
         page = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">', 1)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page, encoding="utf-8")
+
+    # 404.html: GitHub Pages shows it for any address that does not exist (a deleted text,
+    # a mistyped link). It sends the reader to the River home in the same language; without
+    # JavaScript it simply shows the home page.
+    home = (HERE / "index.html").read_text(encoding="utf-8")
+    lost = SEO.sub(lambda m: "<!-- seo: made by build_pages.py -->\n"
+                   '<meta name="robots" content="noindex">\n'
+                   "<script>location.replace((/^\\/(ja|fr)(\\/|$)/.exec(location.pathname) || ['/'])[0].replace(/\\/?$/, '/'))</script>\n"
+                   "<!-- /seo -->", home, count=1)
+    lost = lost.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">', 1)
+    (HERE / "404.html").write_text(lost, encoding="utf-8")
 
     # sitemap.xml
     by_route = {}

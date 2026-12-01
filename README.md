@@ -31,6 +31,8 @@ Each is a copy of `index.html` that opens straight at that text, with the text w
 python3 build_pages.py
 ```
 
+A missing address (a deleted text, a mistyped link) shows `404.html`, also made by the script, which sends the reader to the River home in the same language (`/ja/…` to `/ja/`).
+
 The folders `t/`, `ja/`, `fr/` and `about/` are made by the script: never edit them by hand, and never write inside the marks in `index.html`. `check.py` leaves those folders alone (`IGNORE`), because their links are read from the site's root.
 
 To tell Google about the site once: in Google Search Console, add `river.yoso.one` and submit `https://river.yoso.one/sitemap.xml`. Bing Webmaster Tools can import it from Google.
